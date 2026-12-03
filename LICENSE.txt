@@ -1,0 +1,26 @@
+Tony Ford's CloudFlare Server Panel
+Copyright (c) Anthony W. Ford, Jr. (Tony Ford) & AI Team. All rights reserved.
+
+You may:
+  - use this app for free, for personal use or at a business
+  - share it with others for free, exactly as you received it, with this license and the credits included
+  - host your own websites, apps and files with it
+
+You may NOT:
+  - modify it, or share modified versions
+  - sell it, charge for it, or make any profit from the app itself
+  - include it in paid content, paid products, paid courses or paid bundles
+  - remove or change the credits
+
+This is not open source software.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. I AM NOT RESPONSIBLE FOR HOW IT IS USED OR MISUSED.
+YOU ARE RESPONSIBLE FOR YOUR CLOUDFLARE ACCOUNT, ITS TERMS AND ANY CHARGES ON IT, AND FOR WHAT YOU HOST.
+KEEP YOUR API TOKEN AND KEYS PRIVATE. CHECK YOUR LOCAL LAWS.
+
+I'm not connected to or endorsed by Cloudflare. Cloudflare is a trademark of its owner.
+
+Third-party software (Python, SQLite, Tcl/Tk, psutil, Pillow, pystray, six, certifi, PyInstaller, and the
+BLAKE3 reference design) keeps its own licenses. cloudflared is downloaded from Cloudflare's official GitHub
+and keeps Cloudflare's license. They are listed in CREDITS.txt.
+

@@ -1,0 +1,66 @@
+CREDITS AND LICENSES
+Tony Ford's CloudFlare Server Panel
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team
+
+I made this app, and I'm glad to share it free. It stands on the shoulders of some great free software. Here's who deserves the thanks, and the licenses they use. Every one of them is a free, permissive license.
+
+PYTHON  (also its built-in web server, HTTPS, zip and SQLite parts)
+  License: Python Software Foundation License.   https://www.python.org
+
+SQLITE  (the built-in database that keeps your settings, logs, chat and schedules)
+  License: Public domain.   https://www.sqlite.org
+
+TCL/TK  (the window toolkit)
+  License: Tcl/Tk license (BSD style).   https://www.tcl.tk
+
+PSUTIL  (reads this PC's CPU, memory, disk and network)
+  License: BSD 3-Clause.   https://github.com/giampaolo/psutil
+
+PILLOW  (pictures and the tray icon)
+  License: MIT-CMU (HPND).   https://python-pillow.org
+
+PYSTRAY  (the tray icon and Windows notifications)
+  License: LGPL v3 (used unmodified, as a separate library).   https://github.com/moses-palmer/pystray
+
+SIX  (used by pystray)
+  License: MIT.   https://github.com/benjaminp/six
+
+CERTIFI  (trusted certificates for safe HTTPS to Cloudflare and GitHub)
+  License: Mozilla Public License 2.0.   https://github.com/certifi/python-certifi
+
+BLAKE3  (the file-naming hash Cloudflare Pages uses; my plain-Python copy follows the public reference design)
+  License: CC0 1.0 / Apache License 2.0.   https://github.com/BLAKE3-team/BLAKE3
+
+PYINSTALLER  (turns the app into one .exe)
+  License: GPLv2 or later with a special exception that lets apps made with it use any license.
+  https://pyinstaller.org
+
+POPPINS  (font used when drawing the framed picture)
+  License: SIL Open Font License 1.1.   https://github.com/itfoundry/poppins
+
+R2 UPLOADS
+  R2 is reached through its S3-compatible API with AWS Signature Version 4, written on Python's standard
+  library (no AWS code is included).
+
+CLOUDFLARED  (downloaded by the app when you ask, not included in it)
+  Cloudflare's tunnel program, from https://github.com/cloudflare/cloudflared. License: Apache License 2.0.
+  The app checks its SHA-256 checksum and Cloudflare's signature before using it.
+
+CLOUDFLARE
+  The app uses Cloudflare's public APIs (REST, GraphQL Analytics, R2, Pages Direct Upload and Workers AI)
+  with YOUR account, YOUR token and YOUR keys. Cloudflare, Cloudflare Tunnel, R2, Pages, Workers, Workers AI,
+  Zero Trust and Turnstile are trademarks of their owner. I'm not connected to or endorsed by Cloudflare.
+
+AI MODELS
+  The AI helper runs models hosted by Cloudflare Workers AI (for example Meta's Llama 3.1 8B Instruct) on
+  your account, under the model makers' own licenses and Cloudflare's terms. Nothing AI is bundled in the app.
+
+OTHER NAMES
+  Windows is a trademark of Microsoft. GitHub is a trademark of GitHub, Inc. PHP is a trademark of the PHP
+  Group. I mention them only to say what the app works with. I'm not connected to or endorsed by them.
+
+THIS APP
+  Tony Ford's CloudFlare Server Panel, by Anthony W. Ford, Jr. (Tony Ford) & AI Team.
+  Free to use and share, exactly as it is, including at a business. No modifications, no profit, not for
+  use in paid content. Not open source.
+  Ideas and bug reports are welcome on my GitHub: https://github.com/AWFordJr
